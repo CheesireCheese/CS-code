@@ -33,15 +33,19 @@ def ReadData(filename):
 #e
 def Calculate():
     total = int(Pop())
-    while Pop() != -1:
-        if Pop() == "+":
+    popped = 0
+    while popped != -1:
+        popped = Pop()
+        if popped == "+":
             total += int(Pop())
-        elif Pop() == "-":
+        elif popped == "-":
             total -= int(Pop())
-        elif Pop() == "/":
+        elif popped == "/":
             total /= int(Pop())
-        elif Pop() == "*":
+        elif popped == "*":
             total *= int(Pop())
+        elif popped == "^":
+            total **= int(Pop())
     return total
 #fi
 ReadData(input("input file name "))
