@@ -47,3 +47,30 @@ def Calculate():
 ReadData(input("input file name "))
 total = Calculate()
 print(total)
+
+#2a
+class NewRecord():
+    def __init__(self, key, item1, item2):
+        self.key = key
+        self.item1 = item1
+        self.item2 = item2
+#bi
+global HashTable, Spare
+HashTable = [None] * 200    #1d array of integer
+Spare = [None] * 100        #1d array of integer
+#bii
+def Initialise():
+    for i in range(200):
+        HashTable[i] = NewRecord(-1, -1, -1)
+    for i in range(100):
+        Spare[i] = NewRecord(-1, -1, -1)
+#c
+def CalculateHash(key):
+    return key % 200
+#d
+def InsertIntoHash(record):
+    if HashTable.key[CalculateHash(record.key)] == -1:
+        HashTable.key[CalculateHash(record.item1)]
+
+
+#3
